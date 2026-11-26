@@ -205,7 +205,7 @@
 					"date": "2026-11-26",
 					"localizedDescription": "- Adapted Tor startup scene injection to latest SceneDelegate changes.\n- Fixed build of latest Gecko.\n- Merge remote-tracking branch 'upstream/main'\n- Adapt the GPU process foreground workaround in 6efe686 for new multiple window support in 9f9ae28\n- Constrain the GPU process foreground workaround in 6efe686 to iOS 26+, since it don't work on earlier versions\n- Add missing window focus patches in 9f9ae28\n- Support multiple windows on iPadOS (#462)\n- Add a little crossfade animation to the menu / downloads button swapping\n- Allow customizing the toolbar (#411, #537)\n- Fix an issue where the webpage being navigated to would flash or appear immediately before navigation swipe gesture finishes\n- Hide the content crashed error page if a session termination is automatically recovered",
 					"downloadURL": "https://github.com/tladesignz/onion-cider/releases/download/0.22.1/Onion.Cider.ipa",
-					"size": 129228185
+					"size": 129407628
 				}
 			]
 		}
