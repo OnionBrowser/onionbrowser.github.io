@@ -1,0 +1,37 @@
+---
+layout: default
+permalink: /download
+title: Onion Browser | Download
+description: Download Onion Browser and Onion Cider for iOS.
+---
+
+{% assign download_data = site.data.download %}
+{% capture alt_store_url %}{{ download_data.alt_store_url1 }}{{ site.url }}{{ site.baseurl }}{{ download_data.alt_store_url2 }}{{ download_data.alt_store_url3 }}{% endcapture %}
+
+{% for app in download_data.download_apps %}
+<div class="disclaimer-area section-padding{% cycle '', ' section-gray' %}">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="disclaimer-inner">
+                    <h1 class="page-header">{{ download_data.title }} {{ app.title }}</h1>
+                    <p>{{ app.text | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                    {% for item in app.options %}
+                    {% assign item_url = item.url %}
+                    {% if item.altstore %}
+                    {% assign item_url = alt_store_url %}
+                    {% endif %}
+                    <h4>{{ item.title }}</h4>
+                    <p>
+                        {{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}<br>
+                        <a href="{{ item_url | escape }}" target="_blank">{% if item.image %}<img src="{{ site.baseurl }}{{ item.image }}" alt="{{ item.alt }}" width="220">{% else %}{{ item.link_text }}{% endif %}</a>
+                    </p>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endfor %}
+
+{% include general/bottom_donate_area.html %}

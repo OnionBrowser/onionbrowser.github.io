@@ -1,0 +1,60 @@
+title: Download
+
+
+# Each option shows a badge if it has an image, otherwise a text link.
+# Set "altstore: true" to link to this site's AltStore source, instead of setting a url.
+alt_store_url1: https://altdirect.app/?url=
+alt_store_url2: /assets/source.json
+alt_store_url3: "&exclude=livecontainer,stikstore,trollapps,feather"
+
+
+download_apps:
+  - title: Onion Browser
+    text: Our stable browser for iPhone and iPad.
+    options:
+      - title: App Store
+        text: The easiest way to install, with automatic updates from Apple.
+        url: https://apps.apple.com/us/app/onion-browser/id519296448
+        image: /assets/img/app-store.png
+        alt: app-store-button
+
+      - title: AltStore or SideStore
+        text: "Add our source to [AltStore](https://altstore.io/) or [SideStore](https://sidestore.io/) to install without the App Store."
+        altstore: true
+        image: /assets/img/Altstore.png
+        alt: alt-store-button
+
+      # Uncomment and fill in the public invitation link to show TestFlight.
+      # - title: TestFlight
+      #   text: Try upcoming versions before they are released.
+      #   url: https://testflight.apple.com/join/XXXXXXXX
+      #   link_text: Join the beta on TestFlight
+
+      - title: IPA releases
+        text: Download the IPA file and release notes from GitHub, to sideload it yourself.
+        url: https://github.com/OnionBrowser/OnionBrowser/releases/latest
+        link_text: Latest Onion Browser release
+
+      - title: Source code
+        text: Read the code, or build it yourself.
+        url: https://github.com/OnionBrowser/OnionBrowser
+        link_text: Onion Browser on GitHub
+
+  - title: Onion Cider (alpha)
+    text: "**Very early alpha software**, for testing only. It is not available in the App Store. [Learn more about Onion Cider](/cider)."
+    options:
+      - title: AltStore or SideStore
+        text: "Uses the same source as Onion Browser. Select **Keep App Extensions** during installation, as Onion Cider will not work without them."
+        altstore: true
+        image: /assets/img/Altstore.png
+        alt: alt-store-button
+
+      - title: IPA releases
+        text: Download the IPA file and release notes from GitHub. LiveContainer and sideloading with a distribution certificate are not supported.
+        url: https://github.com/tladesignz/onion-cider/releases/latest
+        link_text: Latest Onion Cider release
+
+      - title: Source code
+        text: Read the code, or build it yourself.
+        url: https://github.com/tladesignz/onion-cider
+        link_text: Onion Cider on GitHub

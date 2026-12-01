@@ -4,8 +4,7 @@ navigation_links:
   - title: Privacy
     url: /privacy-policy
   - title: Download
-    url: "https://apps.apple.com/us/app/onion-browser/id519296448"
-    external: true
+    url: /download
   - title: Code
     url: "https://github.com/onionbrowser/onionbrowser"
     external: true
