@@ -1,0 +1,93 @@
+special_area:
+  title: Onion Cider
+  subtitle: Bringing a full Tor Browser to iOS.
+
+
+tor_area:
+  image: /assets/img/CiderIcon.jpg
+  alt: Onion Cider icon
+  description: Onion Cider is an experimental, Tor-enabled web browser for iOS 15 and later, built on Gecko, the engine behind Firefox and Tor Browser. It is our first step towards a genuine Tor Browser experience on iOS.
+  text: Read the announcement on the
+  link_text: Guardian Project blog
+  url: https://guardianproject.info/2026/11/02/brewing-onion-cider-bringing-a-full-tor-browser-to-ios/
+
+
+detail_area:
+  detail_area_items:
+    - title: A real engine choice.
+      text: Nearly all other iOS browsers are built on Apple's WebKit. Onion Cider uses Gecko, opening the way to the improvements and patches made by the Tor Project team.
+      image: /assets/img/CiderConnected.png
+      alt: Onion Cider showing the Tor connection check page
+
+    - title: Tor, built in.
+      text: Onion Cider contains its own Tor client and connects when the app starts.
+      image: /assets/img/CiderStarting.png
+      alt: Onion Cider starting Tor
+
+    - title: Bridges against censorship.
+      text: Choose built-in obfs4, Snowflake or meek bridges, or add your own, if Tor is blocked where you are.
+      image: /assets/img/CiderBridges.png
+      alt: Onion Cider bridge configuration screen
+
+    - title: Fewer leaks.
+      text: Gecko lets us address traffic leaks that we can't fix in Apple's WebKit.
+      image: /assets/img/CiderNoLeaks.png
+      alt: Onion Cider showing an IP address leak test with a Tor exit address
+
+
+download_area:
+  title: Try the alpha
+  text_nodes:
+    - node: "**Onion Cider is very early alpha software.** Expect bugs and missing features. Do not rely on it where your safety depends on your privacy or anonymity."
+    - node: "Install it by adding our source to [AltStore](https://altstore.io/) or SideStore. Select **Keep App Extensions** during installation, as Onion Cider will not work without them. LiveContainer is not supported, nor is sideloading with a distribution certificate."
+    - node: "You can also get builds from the [releases page](https://github.com/tladesignz/onion-cider/releases). Onion Cider is not available in the App Store."
+  alt_store_url1: https://altdirect.app/?url=
+  alt_store_url2: /assets/source.json
+  alt_store_url3: "&exclude=livecontainer,stikstore,trollapps,feather"
+  alt_store_button: /assets/img/Altstore.png
+  alt_store_alt: alt-store-button
+
+
+about_area:
+  about_items:
+    - title: Why Onion Cider?
+      text_nodes:
+        - node: "Thanks to the [European Union Digital Markets Act (DMA)](https://digital-markets-act.ec.europa.eu/index_en), Apple must now [allow third-party browser engines on iOS](https://developer.apple.com/support/alternative-browser-engines/) in Europe, and now in Japan as well. That is one way to reach mainstream iPhone users there."
+        - node: "Sideloading, such as through [AltStore](https://altstore.io/), is another. It may better support people in China, Iran, Russia and elsewhere who already face app store censorship and limitations. We are exploring both paths."
+
+    - title: Who is behind it?
+      text_nodes:
+        - node: "Onion Cider is a [Guardian Project](https://guardianproject.info/) effort, building on over ten years of work on [Onion Browser](https://onionbrowser.com) and [Orbot for iOS](https://orbot.app), and on [Orfox](https://blog.torproject.org/tor-heart-orbot-and-orfox/), which brought Tor Browser to Android. It is based on the open source [Reynard Browser](https://github.com/minh-ton/reynard-browser)."
+        - node: "This work is supported by the crowdfunding campaign from [Funding the Commons and Tor Project](https://blog.torproject.org/funding-internet-freedom-together/)."
+
+    - title: What happens to Onion Browser?
+      text_nodes:
+        - node: "We will keep shipping and maintaining Onion Browser and Orbot. As the new browser matures, we will help you pick the right one for you and publish a guide for a smooth transition."
+
+    - title: Is this Tor Browser?
+      text_nodes:
+        - node: "Not yet. Tor Browser for iOS is our goal, and we plan to seek the Tor Project's approval to use that name. Until then, the project is called Onion Cider."
+
+
+roadmap_area:
+  title: One year roadmap
+  text: "These are plans and may change. The [announcement](https://guardianproject.info/2026/11/02/brewing-onion-cider-bringing-a-full-tor-browser-to-ios/) has the full roadmap."
+  roadmap_items:
+    - title: Q1 (October 2026)
+      text: Share our plans, research the open route (Reynard) and the Apple route (BrowserEngineKit), and start a risk and threat analysis of Apple as a platform. The first Onion Cider alphas are out.
+
+    - title: Q2 (January 2027)
+      text: Show demos and prototypes, work more closely with the Tor Project, refresh the Onion Browser threat model, and pick our main distribution path.
+
+    - title: Q3 (April 2027)
+      text: Launch the initial Tor Browser for iOS alpha via TestFlight and sideloading, work with the Tor UX team, and align with the Tor Project on branding.
+
+    - title: Q4 (July 2027)
+      text: Help people move over from Onion Browser, and decide on launch plans, whether a beta or a full public debut.
+
+
+dev_area:
+  title: Get involved.
+  text: Onion Cider is <a href="https://github.com/tladesignz/onion-cider">free and open source</a>. <a href="https://guardianproject.info/contact/">Reach out to us</a> if you are interested in learning more, collaborating or contributing.
+  github_url: https://github.com/tladesignz/onion-cider
+  github_text: Onion Cider on GitHub

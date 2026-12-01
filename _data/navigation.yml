@@ -11,6 +11,8 @@ navigation_links:
     external: true
   - title: Faqs
     url: /faqs
+  - title: Onion Cider
+    url: /cider
   - title: Legal
     url: /legal
   - title: Donate

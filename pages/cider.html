@@ -1,0 +1,125 @@
+---
+layout: default
+permalink: /cider
+title: Onion Browser | Onion Cider
+description: Onion Cider - Bringing a full Tor Browser to iOS.
+---
+
+{% assign cider_data = site.data.cider %}
+
+<div class="special-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="special-inner text-center">
+                    <h2>{{ cider_data.special_area.title }}</h2>
+                    <p class="mb-0">{{ cider_data.special_area.subtitle }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="tor-area section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="tor-inner">
+                    <div class="tor-header text-center">
+                        <img src="{{ site.baseurl }}{{ cider_data.tor_area.image }}" alt="{{ cider_data.tor_area.alt }}" width="160">
+                        <p>{{ cider_data.tor_area.description }}</p>
+                        <span>{{ cider_data.tor_area.text }} <a href="{{ cider_data.tor_area.url }}" target="_blank">{{ cider_data.tor_area.link_text }}</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="detail-area section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="detail-inner">
+                    {% for item in cider_data.detail_area.detail_area_items %}
+                    <div class="detail-item">
+                        <div class="d-thumb">
+                            <img src="{{ site.baseurl }}{{ item.image }}" alt="{{ item.alt }}">
+                        </div>
+                        <div class="d-desc">
+                            <h4>{{ item.title }}</h4>
+                            <p>{{ item.text }}</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="disclaimer-area section-padding section-gray">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="disclaimer-inner">
+                    <h1>{{ cider_data.download_area.title }}</h1>
+                    {% for text in cider_data.download_area.text_nodes %}
+                    <p>{{ text.node | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                    {% endfor %}
+                    <a href="{{ cider_data.download_area.alt_store_url1 }}{{ site.url }}{{ site.baseurl }}{{ cider_data.download_area.alt_store_url2 }}{{ cider_data.download_area.alt_store_url3 | escape }}" target="_blank"><img src="{{ site.baseurl }}{{ cider_data.download_area.alt_store_button }}" alt="{{ cider_data.download_area.alt_store_alt }}" width="318"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="disclaimer-area section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="disclaimer-inner">
+                    {% for item in cider_data.about_area.about_items %}
+                    <h4>{{ item.title }}</h4>
+                    {% for text in item.text_nodes %}
+                    <p>{{ text.node | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                    {% endfor %}
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="disclaimer-area section-padding section-gray">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="disclaimer-inner">
+                    <h1>{{ cider_data.roadmap_area.title }}</h1>
+                    <p>{{ cider_data.roadmap_area.text | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                    {% for item in cider_data.roadmap_area.roadmap_items %}
+                    <h4>{{ item.title }}</h4>
+                    <p>{{ item.text }}</p>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="dev-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-12">
+                <div class="dev-inner">
+                    <h2>{{ cider_data.dev_area.title }}</h2>
+                    <p>{{ cider_data.dev_area.text }}</p>
+                    <a class="github-button" href="{{ cider_data.dev_area.github_url }}" data-size="large" aria-label="{{ cider_data.dev_area.github_text }}">{{ cider_data.dev_area.github_text }}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% include general/bottom_donate_area.html %}
