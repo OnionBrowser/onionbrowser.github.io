@@ -152,6 +152,14 @@
 			},
 			"versions": [
 				{
+					"version": "3.5.0",
+					"buildVersion": "16.508637585",
+					"date": "2026-12-04",
+					"localizedDescription": "- Improved \"Auto-Complete Search Results\" usability:\n- Restored \"Stop Auto-Complete at First Dot\" functionality. Seems to have been ignored for a long time.\n- When selected search result looks like a URL, use it immediately, do not show search page.\n- Updated Tor to 0.4.9.18.\n- Updated Lyrebird to 0.10.1.\n- Updated Snowflake to 2.15.4.\n",
+					"downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
+					"size": 36397930
+				},
+				{
 					"version": "3.4.6",
 					"buildVersion": "211840.296079910",
 					"date": "2026-11-09",
