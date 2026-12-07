@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["68QUP6KP2C.com.miketigas.OnionBrowser", "W36S8KLY7S.com.netzarchitekten.OnionBrowser2"],
+        "components": [
+          {
+            "/": "/rc/*",
+            "comment": "Orbot iOS remote control universal links"
+          }
+        ]
+      }
+    ]
+  }
+}

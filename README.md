@@ -12,7 +12,7 @@ When Ruby & Jekyll installed:
 > git clone https://github.com/OnionBrowser/onionbrowser.github.io.git
 
 # navigate to the folder
-> cd OnionBrowser
+> cd onionbrowser.github.io
 
 # install project dependencies
 > bundle install
