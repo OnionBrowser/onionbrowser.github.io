@@ -14,5 +14,8 @@ sass:
  sass_dir: _scss
  style: compressed
 
+include:
+  - .well-known
+
 exclude:
   - README.md
