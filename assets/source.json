@@ -200,6 +200,14 @@
 			},
 			"versions": [
 				{
+					"version": "0.24.3",
+					"buildVersion": "2",
+					"date": "2026-12-10",
+					"localizedDescription": "- Updated to Gecko 161.0\n- Updated Tor to version 0.4.9.18\n- Updated OpenSSL to version 4.1.1\n- Updated Snowflake to version 2.15.4.\n- Lots of UI improvements",
+					"downloadURL": "https://github.com/tladesignz/onion-cider/releases/download/0.24.3/Onion.Cider.ipa",
+					"size": 126210405
+				},
+				{
 					"version": "0.22.1",
 					"buildVersion": "2",
 					"date": "2026-11-26",
